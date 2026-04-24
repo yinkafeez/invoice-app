@@ -1,0 +1,187 @@
+.container {
+  padding-bottom: 120px; /* Space for mobile bottom bar */
+}
+
+.backBtn {
+  background: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: var(--text-main);
+}
+
+.header {
+  background-color: var(--bg-card);
+  padding: 24px 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.statusGroup {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.statusLabel {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.body {
+  background-color: var(--bg-card);
+  padding: 24px;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+/* --- Addresses Layout --- */
+.topSection {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.senderAddress {
+  font-size: 11px;
+  color: var(--text-secondary);
+  line-height: 18px;
+}
+
+.middleSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.label {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.bold {
+  font-weight: 700;
+  color: var(--text-main);
+  font-size: 15px;
+}
+
+/* --- Table Section --- */
+.tableWrapper {
+  margin-top: 40px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table {
+  background-color: #f9fafe;
+  padding: 24px;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.totalBar {
+  background-color: #373b53;
+  color: white;
+  padding: 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.grandTotal {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* --- Footer Controls --- */
+.mobileActions {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-card);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* .desktopActions {
+  display: none;
+} */
+.desktopOnly {
+  display: none;
+}
+
+/* --- TABLET / DESKTOP --- */
+@media (min-width: 768px) {
+  .container {
+    padding-bottom: 0;
+  }
+  .mobileActions {
+    display: none;
+  }
+
+  .statusGroup {
+    width: auto;
+    gap: 20px;
+  }
+  .desktopActions {
+    display: flex;
+    gap: 8px;
+  }
+
+  .topSection {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .middleSection {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .tableRow {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 1fr;
+  }
+  .desktopOnly {
+    display: block;
+  }
+  .qtyMobile {
+    display: none;
+  }
+}
+
+/* Button variants */
+.editBtn {
+  background: #f9fafe;
+  color: #7e88c3;
+  padding: 16px 24px;
+  border-radius: 24px;
+  font-weight: 700;
+}
+.deleteBtn {
+  background: #ec5757;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 24px;
+  font-weight: 700;
+}
+.paidBtn {
+  background: #7c5dfa;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 24px;
+  font-weight: 700;
+}
